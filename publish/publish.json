@@ -1,0 +1,47 @@
+{
+  "mod_id": "tradewind_war_horns",
+  "display_name": "Recruits: War Horns",
+  "slug": "recruits-war-horns",
+  "summary": "Blow an Officer's Horn or a vanilla goat horn and your Villager Recruits obey: Volley, Line Formation, Rally, Hold, Charge. Uses vanilla goat horn sounds.",
+  "license_id": "MIT",
+  "version_from": "gradle.properties",
+  "jar": "build/libs/recruits-warhorns-1.21.1-neoforge-{version}.jar",
+  "client_side": "required",
+  "server_side": "required",
+  "modrinth_categories": [
+    "game-mechanics",
+    "equipment"
+  ],
+  "curseforge_categories": [
+    "Adventure and RPG",
+    "Armor, Tools, and Weapons"
+  ],
+  "dependencies": [
+    {
+      "name": "Villager Recruits",
+      "modrinth": "villager-recruits",
+      "curseforge": "recruits",
+      "type": "required"
+    }
+  ],
+  "links": {
+    "source": "https://github.com/connerkward/recruits-warhorns",
+    "issues": "https://github.com/connerkward/recruits-warhorns/issues"
+  },
+  "listing": {
+    "modrinth": "publish/MODRINTH.md",
+    "curseforge": "publish/CURSEFORGE.md",
+    "changelog": "publish/CHANGELOG.md",
+    "icon": "publish/icon-512.png"
+  },
+  "gallery": [],
+  "export": {
+    "exclude": [
+      "build/**",
+      "run/**",
+      "libs/**",
+      ".gradle/**"
+    ],
+    "jar_exclude": []
+  }
+}

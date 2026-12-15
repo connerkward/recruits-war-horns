@@ -1,0 +1,17 @@
+{
+  "item.tradewind_war_horns.officer_horn": "Officer's Horn",
+  "item.tradewind_war_horns.officer_horn.desc": "Hold to blow a call your recruits obey (2 s; you can't fight while blowing).",
+  "item.tradewind_war_horns.boatswain_whistle": "Boatswain's Whistle",
+  "item.tradewind_war_horns.boatswain_whistle.desc": "A bosun's call: the officer's calls in pipe language, a higher note than the horn.",
+  "tradewind_war_horns.named_call": "%s (%s)",
+  "tradewind_war_horns.cycle_hint": "Sneak + use: change the call",
+  "tradewind_war_horns.call.volley": "Volley",
+  "tradewind_war_horns.call.line": "Line Formation",
+  "tradewind_war_horns.call.rally": "Rally",
+  "tradewind_war_horns.call.hold": "Hold",
+  "tradewind_war_horns.call.charge": "Charge",
+  "tradewind_war_horns.call_set": "Call: %s",
+  "tradewind_war_horns.answered": "%s: %s recruits answered",
+  "tradewind_war_horns.broke_off": "The call broke off.",
+  "tradewind_war_horns.heard": "%s sounds to the %s, %s"
+}

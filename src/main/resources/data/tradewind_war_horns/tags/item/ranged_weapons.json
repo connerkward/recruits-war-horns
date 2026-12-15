@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "musketmod:musket",
+      "required": false
+    },
+    {
+      "id": "musketmod:musket_with_bayonet",
+      "required": false
+    },
+    {
+      "id": "musketmod:musket_with_scope",
+      "required": false
+    },
+    {
+      "id": "musketmod:blunderbuss",
+      "required": false
+    },
+    {
+      "id": "musketmod:pistol",
+      "required": false
+    },
+    {
+      "id": "medieval_boomsticks:arquebus",
+      "required": false
+    },
+    {
+      "id": "medieval_boomsticks:handgonne",
+      "required": false
+    },
+    {
+      "id": "medieval_boomsticks:spikedhandgonne",
+      "required": false
+    },
+    {
+      "id": "medieval_boomsticks:arbalest",
+      "required": false
+    },
+    {
+      "id": "medieval_boomsticks:recurve_bow",
+      "required": false
+    }
+  ]
+}

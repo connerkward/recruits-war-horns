@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tradewind_war_horns:item/boatswain_whistle"
+  }
+}
