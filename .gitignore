@@ -1,6 +1,5 @@
 build/
 run/
-runs/
 .gradle/
-libs/*.jar
-*.log
+libs/
+*.iml

@@ -8,7 +8,7 @@ Field values for the project and version forms (the upload script reads `publish
 - Summary: Blow an Officer's Horn or a vanilla goat horn and your Villager Recruits obey: Volley, Line Formation, Rally, Hold, Charge. Uses vanilla goat horn sounds.
 - Categories: game-mechanics, equipment. Environment: required on client and server. License: MIT
 - Source and issues: https://github.com/connerkward/recruits-warhorns (proposed, not created yet)
-- Icon: `publish/icon-512.png`
+- Icon: `publish/icon.png`
 
 ## Version form
 - Version `0.1.0`; name `Recruits: War Horns 0.1.0`; type beta; NeoForge; 1.21.1
@@ -18,33 +18,24 @@ Field values for the project and version forms (the upload script reads `publish
 
 ## Description (markdown body)
 
-**Recruits: War Horns** gives your **Villager Recruits** officer's calls. Hold right-click on an Officer's Horn for two seconds and every recruit you own within earshot obeys. All sounds are vanilla goat horn sounds.
+Sound the horn, and your army moves.
 
-**Requires Villager Recruits (1.15.2 or newer) and NeoForge 1.21.1, on both client and server.**
+**Recruits: War Horns** lets you command your Villager Recruits the way captains did: with a horn. Pick a call, raise it and blow, and every soldier within earshot answers at once. Archers loose together, shields come to the front, the whole line turns on your signal.
 
-### The five calls
-Sneak + right-click cycles the call (shown in the item name); right-click and hold blows it.
-- **Volley**: ranged recruits pick a target in front of you and all fire in the same tick; melee recruits hold and raise shields.
-- **Line Formation**: a two-rank line facing your way. Shields, pikes and other melee in front, bows, crossbows and guns behind, horsemen on the flanks.
-- **Rally**: a ring around you, facing out, sized to the number of recruits.
-- **Hold**: stand where you are.
-- **Charge**: aggressive, each recruit given one of the hostiles in front of you.
+<!-- gallery -->
 
-### Items
-- **Officer's Horn**: goat horn + 2 copper ingots + red wool. Heard 128 blocks, 4 s cooldown.
-- **Boatswain's Whistle**: iron ingot + iron nugget + chain. The same calls at a higher pitch, heard 96 blocks, 3 s cooldown.
-- Both also turn up (6%) in pillager outpost, shipwreck and buried treasure chests.
-- **Vanilla goat horns work too**: Ponder = Hold, Sing = Rally, Seek = Charge, Feel = Line Formation, Admire = Volley. Call, Yearn and Dream stay plain goat horns.
+## How it plays
+- **Five calls.** Volley (every archer fires together), Line Formation (shields in front, bows behind, riders on the flanks), Rally (a ring around you), Hold and Charge.
+- **Officer's Horn and Boatswain's Whistle.** Craft them, or find them in outposts, shipwrecks and buried treasure.
+- **Goat horns work too.** Each vanilla goat horn plays one of the calls.
+- **It takes a breath.** Blowing takes two seconds and leaves you open, so choose your moment.
+- **Heard from afar.** Walls muffle the call, and other players get a hint of which direction it came from.
 
-### Rules
-- The blower can't attack while blowing (2 s). Letting go early cancels the call.
-- Only your own recruits obey. Orders reach 64 blocks by default; each solid block between you and a recruit takes 8 blocks off, up to 6 blocks.
-- Other players beyond 24 blocks get an action-bar line with the horn's compass direction.
+## Getting started
+Craft an Officer's Horn, or use a goat horn you already carry, and blow it near your recruits. Only your own troops obey. Range and which goat horn plays which call are adjustable in the config.
 
-### Config and commands
-`config/tradewind_war_horns-common.toml`: `orderRange` (64), `goatHornCalls` (true), `compassHint` (true). Op commands: `/recruitswarhorns blow <player> <officer|whistle> [call]` and `/recruitswarhorns recruits <player>`.
+## Works with
+- **Villager Recruits:** required, and it is the army you command.
 
-### Notes
-- Sounds are the vanilla goat horn sounds only; item art is drawn for this mod.
-- The existing "Recruits- Horns of War Addon" by Knightmare_Broke is 1.20.1 only; this mod is separate and shares no code or assets with it.
-- Not affiliated with Villager Recruits or talhanation. No code or assets from it are included. MIT licensed.
+## Requirements
+Minecraft 1.21.1 and NeoForge, plus [Villager Recruits](https://modrinth.com/mod/villager-recruits). Install on both the client and the server. An unofficial add-on, not affiliated with Villager Recruits.

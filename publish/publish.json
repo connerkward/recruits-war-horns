@@ -2,7 +2,8 @@
   "mod_id": "tradewind_war_horns",
   "display_name": "Recruits: War Horns",
   "slug": "recruits-war-horns",
-  "summary": "Blow an Officer's Horn or a vanilla goat horn and your Villager Recruits obey: Volley, Line Formation, Rally, Hold, Charge. Uses vanilla goat horn sounds.",
+  "summary": "Blow an Officer's Horn or a goat horn and your Villager Recruits obey: Volley, Line Formation, Rally, Hold, Charge. Uses vanilla goat horn sounds.",
+  "tagline": "Blow a horn and your recruits move as one",
   "license_id": "MIT",
   "version_from": "gradle.properties",
   "jar": "build/libs/recruits-warhorns-1.21.1-neoforge-{version}.jar",
@@ -25,16 +26,33 @@
     }
   ],
   "links": {
-    "source": "https://github.com/connerkward/recruits-warhorns",
-    "issues": "https://github.com/connerkward/recruits-warhorns/issues"
+    "source": "https://github.com/connerkward/recruits-war-horns",
+    "issues": "https://github.com/connerkward/recruits-war-horns/issues"
   },
   "listing": {
     "modrinth": "publish/MODRINTH.md",
     "curseforge": "publish/CURSEFORGE.md",
     "changelog": "publish/CHANGELOG.md",
-    "icon": "publish/icon-512.png"
+    "icon": "publish/icon.png",
+    "banner": "publish/banner.png"
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "file": "recruits-warhorns-01-line-formation.png",
+      "title": "Line Formation",
+      "description": "Recruits answer an Officer's Horn Line call: shield and melee recruits in front, archers in a rear rank."
+    },
+    {
+      "file": "recruits-warhorns-02-rally-ring.png",
+      "title": "Rally ring",
+      "description": "A Rally call gathers the recruits into a ring around the player."
+    },
+    {
+      "file": "recruits-warhorns-03-horn-and-whistle.png",
+      "title": "Horn and whistle",
+      "description": "The Officer's Horn and Boatswain's Whistle in item frames beside a vanilla goat horn."
+    }
+  ],
   "export": {
     "exclude": [
       "build/**",
@@ -43,5 +61,9 @@
       ".gradle/**"
     ],
     "jar_exclude": []
+  },
+  "curseforge": {
+    "project_id": 1878884,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/recruits-war-horns"
   }
 }

@@ -14,21 +14,21 @@ description='''
 Officer's calls for Villager Recruits. Blow the Officer's Horn (or a vanilla goat horn) and your recruits obey: Volley, Line Formation, Rally, Hold, Charge. Uses vanilla goat horn sounds. Needs Villager Recruits; install on both client and server.
 '''
 
-[[dependencies.recruitswarhorns]]
+[[dependencies.tradewind_war_horns]]
 modId="neoforge"
 type="required"
 versionRange="[21.1,)"
 ordering="NONE"
 side="BOTH"
 
-[[dependencies.recruitswarhorns]]
+[[dependencies.tradewind_war_horns]]
 modId="minecraft"
 type="required"
 versionRange="[1.21.1,1.21.2)"
 ordering="NONE"
 side="BOTH"
 
-[[dependencies.recruitswarhorns]]
+[[dependencies.tradewind_war_horns]]
 modId="recruits"
 type="required"
 versionRange="[1.15.2,)"
